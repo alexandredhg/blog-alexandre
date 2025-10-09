@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina de Cadastrar Produtos</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+</head>
+    <body>
+        <h1>Cadastro de Produtos</h1>
+        <br>
+        <div>
+            <form id="formCadProduto">
+                <div>
+                    <label for="txtNome">* Nome do Produto:</label>
+                    <input type="text" id="txtNome" />
+                </div>
+                <br>
+                <div>
+                    <label for="txtCodigo">* Código do Produto:</label>
+                    <input type="codigo" id="txtCodigo" />
+                </div>
+                <br>
+                <div>
+                    <label for="txtValor">* Valor do Produto:</label>
+                    <input type="valor" id="txtValor" />
+                </div>                               
+                <br>
+                <div>
+                    <button type="submit" id="btnSubmit">Cadastrar</button>
+                </div>
+            </form>
+        </div>
+        <br>
+        <div id="divMensagem" role="alert" aria-live="assertive"></div>
+        <br>
+        <a href="gestaoProduto.html">Voltar</a>
+        <br>
+    </body>
+    <br>
+<script type="module" src="dist/cadProduto.js"></script>
+<br>
+</html>

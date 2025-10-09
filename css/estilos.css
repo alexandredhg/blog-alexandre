@@ -1,0 +1,38 @@
+th,td{
+    border: 3px solid black;
+}
+
+table{
+    width: 90%;
+    margin: auto ;
+}
+
+*{
+    font-size: 32px;
+    padding: 0;
+}
+
+.destaque{
+    background-color: lightgreen;
+}
+
+.destaque2{
+    background-color: lightblue;
+}
+
+/*h1{
+    background-color: lightblue;
+}*/
+
+td.video{
+    text-align: center;
+    width: 400px;
+}
+
+/*td.fonte{
+    text-align: center;
+}*/
+
+td{
+    text-align: center;
+}

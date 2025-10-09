@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cadastro de Usuário</title>
+        <link rel="stylesheet" href="css/estilos.css"/>
+    </head>
+    <body>
+        <h1>Formulário de Cadastro de Usuário</h1>
+        <form id="formCadUsuario">             
+            <div>
+                <label for="txtNome">* Nome Completo:</label>
+                <input type="text" id="txtNome" />
+            </div>
+            <br>
+            <div>
+                <label for="txtEmail">* E-mail:</label>
+                <input type="email" id="txtEmail" />
+            </div>
+            <br>
+            <div>
+                <label for="txtSenha">* Senha: </label>
+                <input type="password" id="txtSenha" />
+            </div>
+            <br>
+            <div>
+                <label for="txtConfSenha">* Confirmar Senha: </label>
+                <input type="password" id="txtConfSenha" />
+            </div>
+            <br>
+            <div>
+                <label for="txtTelefone">* Telefone:</label>
+                <input type="tel" id="txtTelefone" />
+            </div>
+            <br>
+            <div>
+                <label for="txtDataNascimento">* Data de Nascimenro:</label>
+                <input type="date" id="txtDataNascimento" />
+            </div>
+            <br>
+            <div>
+                <fieldset>
+                    <legend>* Tipo de Usuario:</legend>
+                    <input type="radio" id="rdAdmin" name="rdTipoUsuario" value="admin" />
+                    <label for="rdAdmin">Adiministrador</label>
+                    <br>
+                    <input type="radio" id="rdComum" name="rdTipoUsuario" value="comum" />
+                    <label for="rdComum">Usuario Comum</label>
+                </fieldset>
+            </div>
+            <br>
+            <div>
+                <fieldset>
+                    <legend>* Preferencias</legend>
+                    <input type="checkbox" id="ckEmail" name="ckPreferencias" value="email" />
+                    <label for="ckEmail">Receber Novidades por E-mail</label>
+                    <br>
+                    <input type="checkbox" id="ckSMS" name="ckPreferencias" value="sns" />
+                    <label for="ckSMS">Receber Novidades por Sms</label>
+                </fieldset>
+            </div>
+            <br>
+            <div>
+                <label for="txtEstudo">* Anos de Estudo</label>
+                <input type="number" id="txtEstudo" min="0" max="100" />
+                <br>
+            </div>
+            <br>
+            <div>
+                <label for="slGenero">* Gemero:</label>
+                <select id="slGenero">
+                    <option value="">Selecione...</option>
+                    <option value="F">Feminino</option>
+                    <option value="M">Masculino</option>
+                    <option value="N">Prefiro náo Informar</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="flFoto">* Foto de Perfil</label>
+                <input type="file" id="flFoto" />
+            </div>
+            <br>
+            <div>
+                <label for="txtObs">* Observação:</label>
+                <textarea id="txtObs" rows="4" cols="40"></textarea>
+            </div>
+            <br>
+            <div>
+                <button type="submit" id="btnCadastrar">Cadastrar</button>
+            </div>
+           <br>
+        </form>
+        <!--<hr />-->
+        <div id="divMensagem" role="alert" aria-live="assertive"></div>
+        <br>
+        <a href="gestaoUsuario.html">Voltar</a>
+        <br>        
+    </body>
+    <script type="module" src="dist/cadUsuario.js"></script>
+</html>
