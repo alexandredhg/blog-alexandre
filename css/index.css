@@ -1,0 +1,77 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: 0;
+}
+
+body{
+    margin-right: 50px;
+    margin-left: 50px;
+}
+
+.circulo{
+    
+    border: 5px solid black;   
+    border-radius: 50%;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+
+}
+
+h1{
+    background-color: blueviolet;
+    height: 60px;
+    font-size: 50px;
+    font-family: inherit;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h2{
+    font-size: 40px;
+    color: black;
+    font-family: inherit;
+    text-align: center;
+}
+
+.paragrafo{
+    font-size: 30px;
+    color: black;
+    font-family: inherit;
+}
+
+h3{
+    background-color: red;
+    width: 450px;
+    height: 40px;
+    color: white;
+    font-size: 30px;
+    font-family: inherit;
+    text-align: center;
+}
+
+h4{
+    background-color: red;
+    width: 150px;
+    height: 40px;
+    color: white;
+    font-size: 30px;
+    font-family: inherit;
+    text-align: center;
+}
+
+.menu{
+    font-size: 30px;
+    font-family: inherit;
+    margin-left: 30px;
+    margin-top: 0;
+    margin-bottom: 0;    
+}
+
+.cor{
+    background-color: aqua;
+}
+
